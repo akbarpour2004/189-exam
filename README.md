@@ -1,6 +1,1 @@
-# Mini Shop
-
-A small Python project used in the Git exam.
-
-Examinee: 
-Student ID: 
+Examinee:403644189
